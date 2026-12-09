@@ -21,7 +21,7 @@
   </a>
 
 🌐 Let's connect on
-  <a href="https://www.linkedin.com">
+  <a href="https://www.linkedin.com/in/lounes-abdelaziz/">
     <img
       src="https://img.shields.io/badge/LinkedIn-blue?style=flat&logo=linkedin&logoColor=white&color=0a66c2&labelColor=004182"
       style="position: relative; top: 4px;"
