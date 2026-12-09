@@ -57,8 +57,8 @@
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=abdelaziz-lounes&show_icons=true&theme=tokyonight" height="170" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=abdelaziz-lounes&layout=compact&theme=tokyonight" height="170" />
+  <img src="./profile/stats.svg" alt="GitHub stats" height="170" />
+  <img src="./profile/top-langs.svg" alt="Top languages" height="170" />
 </p>
 
 ---
