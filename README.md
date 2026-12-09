@@ -10,7 +10,7 @@
 
 🔭 I’m currently working on ![End-to-End ML Pipelines](https://img.shields.io/badge/End--to--End-ML%20Pipelines-orange?style=flat&logo=mlflow&logoColor=white&color=orange&labelColor=orange)
 
-![](https://img.shields.io/badge/🧠%20I’m%20currently%20building%20with-%234ea94b?style=for-the-badge&logoColor=white)![](https://img.shields.io/badge/PyTorch-102230?style=for-the-badge&logo=pytorch&logoColor=white)![](https://img.shields.io/badge/TensorFlow-102230?style=for-the-badge&logo=tensorflow&logoColor=white)![](https://img.shields.io/badge/MLflow-102230?style=for-the-badge&logo=mlflow&logoColor=white)![](https://img.shields.io/badge/Snowflake-102230?style=for-the-badge&logo=snowflake&logoColor=white)
+![](https://img.shields.io/badge/🧠%20Building%20with-%234ea94b?style=for-the-badge&logoColor=white)![](https://img.shields.io/badge/PyTorch-102230?style=for-the-badge&logo=pytorch&logoColor=white)![](https://img.shields.io/badge/TensorFlow-102230?style=for-the-badge&logo=tensorflow&logoColor=white)![](https://img.shields.io/badge/MLflow-102230?style=for-the-badge&logo=mlflow&logoColor=white)![](https://img.shields.io/badge/Snowflake-102230?style=for-the-badge&logo=snowflake&logoColor=white)
 
 👨‍💻 All of my projects are available at
   <a href="https://github.com/abdelaziz-lounes?tab=repositories">
@@ -44,7 +44,7 @@
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tensorflow/tensorflow-original.svg" width="40" alt="TensorFlow" />
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/scikitlearn/scikitlearn-original.svg" width="40" alt="scikit-learn" />
   <img src="https://cdn.simpleicons.org/mlflow" width="40" alt="MLflow" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original.svg" width="40" alt="AWS" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-plain.svg" width="40" alt="AWS" />
   <img src="https://cdn.simpleicons.org/snowflake" width="40" alt="Snowflake" />
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" width="40" alt="Docker" />
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="40" alt="Git" />
