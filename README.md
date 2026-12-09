@@ -1,91 +1,73 @@
-# Hi, I'm Abdelaziz 👋 I'm a 🚀 Data & AI engineer ❤️
-
+<h1 align="center">Hi 👋, I'm Abdelaziz</h1>
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?size=30&color=00F7FF&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Abdelaziz+👋;🚀+Machine+Learning+Engineer;❤️+Building+Intelligent+Systems" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&center=true&vCenter=true&width=480&color=6EC9FF&lines=Data+%26+AI+Engineer;Machine+Learning+Engineer;Building+Intelligent+Systems" alt="Typing SVG" />
+</p>
+<p align="left">
+  <img src="https://komarev.com/ghpvc/?username=abdelaziz-lounes&style=for-the-badge&label=Profile%20Views&color=8A2BE2&logo=github" alt="Profile Views" />
+  <img src="https://img.shields.io/github/followers/abdelaziz-lounes?style=for-the-badge&logo=github&label=Followers&color=0d8abc" alt="GitHub Followers" />
+  <img src="https://img.shields.io/github/stars/abdelaziz-lounes?style=for-the-badge&logo=github&label=Stars&color=FFA500" alt="GitHub Stars" />
 </p>
 
----
+🔭 I’m currently working on ![End-to-End ML Pipelines](https://img.shields.io/badge/End--to--End-ML%20Pipelines-orange?style=flat&logo=mlflow&logoColor=white&color=orange&labelColor=orange)
 
-## 💫 About Me
+![](https://img.shields.io/badge/🧠%20Building%20with-%234ea94b?style=for-the-badge&logoColor=white)![](https://img.shields.io/badge/PyTorch-102230?style=for-the-badge&logo=pytorch&logoColor=white)![](https://img.shields.io/badge/TensorFlow-102230?style=for-the-badge&logo=tensorflow&logoColor=white)![](https://img.shields.io/badge/MLflow-102230?style=for-the-badge&logo=mlflow&logoColor=white)![](https://img.shields.io/badge/Snowflake-102230?style=for-the-badge&logo=snowflake&logoColor=white)
 
-* 🎓 Machine Learning Engineer passionate about building scalable AI/ML solutions.
-* ☁️ Skilled in **AWS**, **Snowflake**, and developing **end‑to‑end ML pipelines**.
-* 🧠 Experienced with **PyTorch**, **TensorFlow**, **MLflow**, and production‑grade ML systems.
-* 💻 Full‑stack capable: **Java**, **Python**, **NodeJS**, **React**, **JavaScript**.
-* ⚙️ Strong foundations in **CI/CD**, **Git**, and cloud MLOps.
+👨‍💻 All of my projects are available at
+  <a href="https://github.com/abdelaziz-lounes?tab=repositories">
+    <img
+      src="https://img.shields.io/badge/Repositories-Visit-orange?style=flat&logo=github&logoColor=white&color=ff7e5f&labelColor=ffa500"
+      style="position: relative; top: 4px;"
+      alt="Repositories" />
+  </a>
 
----
+🌐 Let's connect on
+  <a href="https://www.linkedin.com/in/lounes-abdelaziz/">
+    <img
+      src="https://img.shields.io/badge/LinkedIn-blue?style=flat&logo=linkedin&logoColor=white&color=0a66c2&labelColor=004182"
+      style="position: relative; top: 4px;"
+      alt="LinkedIn" />
+  </a>
 
-## 🛠️ Tech Stack
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abdelaziz-lounes/abdelaziz-lounes/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/abdelaziz-lounes/abdelaziz-lounes/output/github-snake.svg" />
+  <img alt="github-snake" src="https://raw.githubusercontent.com/abdelaziz-lounes/abdelaziz-lounes/output/github-snake.svg" />
+</picture>
 
-### **🔧 Machine Learning & AI**
+<h3 align="left">Languages and Tools:</h3>
 
-<p>
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn" />
+<p align="left">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="40" alt="Python" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="40" alt="Java" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="40" alt="JavaScript" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pytorch/pytorch-original.svg" width="40" alt="PyTorch" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tensorflow/tensorflow-original.svg" width="40" alt="TensorFlow" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/scikitlearn/scikitlearn-original.svg" width="40" alt="scikit-learn" />
+  <img src="https://cdn.simpleicons.org/mlflow" width="40" alt="MLflow" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-plain.svg" width="40" alt="AWS" />
+  <img src="https://cdn.simpleicons.org/snowflake" width="40" alt="Snowflake" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" width="40" alt="Docker" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="40" alt="Git" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/githubactions/githubactions-original.svg" width="40" alt="GitHub Actions" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" width="40" alt="React" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" width="40" alt="Node.js" />
 </p>
 
-### **☁️ Cloud & Data**
-
-<p>
-<img src="https://skillicons.dev/icons?i=aws" />
-<img src="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/snowflake.svg" width="48" />
-</p>
-
-### **📦 MLOps & Tools**
-
-<p>
-<img src="https://skillicons.dev/icons?i=docker,git,github,githubactions" />
-</p>
-<p>
-<img src="https://mlflow.org/docs/latest/_static/MLflow-logo-final-black.png" width="110" />
-</p>
-
-### **💻 Programming Languages**
-
-<p>
-<img src="https://skillicons.dev/icons?i=python,java,javascript" />
-</p>
-
-### **🌐 Web Development**
-
-<p>
-<img src="https://skillicons.dev/icons?i=react,nodejs" />
-</p>
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
+<p align="left">
   <img src="./profile/stats.svg" alt="GitHub stats" height="170" />
-  <img src="./profile/top-langs.svg" alt="Top languages" height="170" />
 </p>
 
----
+<table>
+<tr>
+<td>
 
-## 🚀 Featured Projects
+<img src="https://streak-stats.demolab.com?user=abdelaziz-lounes&theme=tokyonight" alt="GitHub streak" height="170" />
 
-### 🔹 **End‑to‑End ML Pipeline with MLflow & AWS**
+</td>
+<td>
 
-A production‑ready pipeline with model tracking, versioning, and automated deployments.
+<img src="./profile/top-langs.svg" alt="Top languages" height="170" />
 
-### 🔹 **Deep Learning Models with TensorFlow & PyTorch**
-
-Computer vision, NLP, and time‑series projects built from scratch and with transfer learning.
-
-### 🔹 **Full‑Stack AI‑Powered Applications**
-
-React + NodeJS + ML backend architectures.
-
----
-
-## 📫 Connect With Me
-
-<p>
-<a href="https://www.linkedin.com"><img src="https://skillicons.dev/icons?i=linkedin" /></a>
-<a href="mailto:your.email@example.com"><img src="https://skillicons.dev/icons?i=gmail" /></a>
-</p>
-
----
-
-⭐️ *Thanks for visiting my profile!*
+</td>
+</tr>
+</table>
